@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "AquaReport",
+    "slug": "aquareport",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "aquareport",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#061923",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aquareport.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "O AquaReport usa a câmera para registrar fotos de vazamentos e problemas hídricos.",
+        "NSPhotoLibraryUsageDescription": "O AquaReport pode acessar imagens para anexar evidências às denúncias.",
+        "NSLocationWhenInUseUsageDescription": "O AquaReport usa sua localização para georreferenciar denúncias no mapa."
+      }
+    },
+    "android": {
+      "package": "com.aquareport.app",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permita escolher fotos para anexar evidências às denúncias.",
+          "cameraPermission": "Permita usar a câmera para fotografar problemas hídricos.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Permita usar sua localização para registrar a denúncia no mapa."
+        }
+      ],
+      "expo-notifications",
+    ]
+  }
+}
